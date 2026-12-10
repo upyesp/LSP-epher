@@ -53,7 +53,7 @@ from LSP.plugin import uri_from_view
 # is the current train, so a symlinked test folder resolves to today's
 # release, with the latest-release fallback covering assemblies that
 # run ahead of their tag.
-_SERVER_VERSION = "0.9.33"
+_SERVER_VERSION = "0.9.36"
 
 # The results view's wrap (ADR-0078 R2): rows pre-broken at the
 # wire's soft-break segments to this width, continuation rows indented
@@ -209,7 +209,7 @@ def _is_epher_view(view: sublime.View) -> bool:
 
 # The markdown gate (ADR-0088): a markdown view is runnable when it
 # carries one epher fence with content. The fence grammar mirrors the
-# server's exactly (a deliberate copy, crates/lsp/src/markdown.rs):
+# server's exactly (a deliberate copy, crates/projection/src/markdown.rs):
 # up to three leading spaces, three or more of one fence character,
 # the info string's first word equal to "epher" case-insensitively, a
 # backtick info string may not contain a backtick, a closing fence is
